@@ -1,0 +1,22 @@
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器文件
+.vscode/
+.idea/
+
+# 环境文件
+.env
+.env.local
+
+# 日志文件
+*.log
+npm-debug.log*
+
+# 依赖目录
+node_modules/
+
+# 本地生成文件
+dist/
+build/
